@@ -1,0 +1,31 @@
+character_id,name,alias,universe_code,faction,base_power_tier,height_cm,weight_kg,is_active_canon,source_ref,seed_status
+mcu_okoye,Okoye,Générale Dora Milaje,MCU_199999,Wakanda / Dora Milaje,street,178,66.0,true,MCU Wiki / Black Panther,ready
+mcu_natasha_romanoff,Natasha Romanoff,Black Widow,MCU_199999,Avengers,street,163,59.5,true,MCU Wiki / Avengers,ready
+mcu_steve_rogers,Steve Rogers,Captain America,MCU_199999,Avengers,superhuman,188,109.0,true,MCU Wiki / Civil War,ready
+mcu_t_challa,T'Challa,Black Panther,MCU_199999,Wakanda,superhuman,183,88.0,true,MCU Wiki / Black Panther,ready
+mcu_bucky_barnes,Bucky Barnes,Winter Soldier,MCU_199999,Avengers / Thunderbolts,superhuman,175,118.0,true,MCU Wiki / Winter Soldier,ready
+mcu_sam_wilson,Sam Wilson,Captain America,MCU_199999,Avengers,superhuman,178,95.0,true,MCU Wiki / Brave New World,ready
+mcu_clint_barton,Clint Barton,Hawkeye,MCU_199999,Avengers,street,191,104.0,true,MCU Wiki / Endgame,ready
+mcu_yelena_belova,Yelena Belova,Black Widow,MCU_199999,Thunderbolts,street,168,61.0,true,MCU Wiki / Black Widow,ready
+mcu_shuri,Shuri,Black Panther,MCU_199999,Wakanda,superhuman,165,54.0,true,MCU Wiki / Wakanda Forever,ready
+mcu_nakia,Nakia,War Dog,MCU_199999,Wakanda,street,165,58.0,true,MCU Wiki / Black Panther,ready
+mcu_ayo,Ayo,Dora Milaje,MCU_199999,Wakanda / Dora Milaje,street,175,65.0,true,MCU Wiki / Falcon & Winter Soldier,ready
+mcu_erik_killmonger,Erik Stevens,Killmonger,MCU_199999,Wakanda / Ex-SOC,superhuman,183,90.0,true,MCU Wiki / Black Panther,ready
+mcu_m_baku,M'Baku,Leader Jabari,MCU_199999,Wakanda / Jabari,street,198,118.0,true,MCU Wiki / Black Panther,ready
+mcu_john_walker,John Walker,U.S. Agent,MCU_199999,Thunderbolts,superhuman,185,93.0,true,MCU Wiki / Falcon & Winter Soldier,ready
+mcu_alexey_shostakov,Alexei Shostakov,Red Guardian,MCU_199999,Thunderbolts,superhuman,188,108.0,true,MCU Wiki / Black Widow,ready
+mcu_antonia_dreykov,Antonia Dreykov,Taskmaster,MCU_199999,Thunderbolts / Red Room,street,175,64.0,true,MCU Wiki / Black Widow,ready
+mcu_melina_vostokoff,Melina Vostokoff,Black Widow,MCU_199999,Red Room,street,168,58.0,true,MCU Wiki / Black Widow,ready
+mcu_shang_chi,Shang-Chi,Shang-Chi,MCU_199999,Avengers / Ten Rings,superhuman,180,78.0,true,MCU Wiki / Shang-Chi,ready
+mcu_kate_bishop,Kate Bishop,Hawkeye,MCU_199999,Young Avengers,street,173,57.0,true,MCU Wiki / Hawkeye,ready
+mcu_matt_murdock,Matt Murdock,Daredevil,MCU_199999,Defenders,street,180,82.0,true,MCU Wiki / Daredevil,ready
+mcu_frank_castle,Frank Castle,The Punisher,MCU_199999,Independent,street,185,91.0,true,MCU Wiki / Punisher,ready
+mcu_crossbones,Brock Rumlow,Crossbones,MCU_199999,HYDRA,street,188,105.0,true,MCU Wiki / Civil War,ready
+mcu_batroc,Georges Batroc,Batroc the Leaper,MCU_199999,Mercenary,street,185,95.0,true,MCU Wiki / Winter Soldier,ready
+mcu_tony_stark,Tony Stark,Iron Man,MCU_199999,Avengers,superhuman,185,102.0,true,MCU Wiki / Endgame,ready
+mcu_peter_parker,Peter Parker,Spider-Man,MCU_199999,Avengers,superhuman,173,73.0,true,MCU Wiki / No Way Home,ready
+mcu_gamora,Gamora,Gamora,MCU_199999,Guardians of the Galaxy,superhuman,175,77.0,true,MCU Wiki / Infinity War,ready
+comics_okoye_616,Okoye,Okoye (616),COMICS_616,Wakanda / Dora Milaje,street,178,66.0,true,Marvel Database / Earth-616,ready
+comics_natasha_616,Natasha Romanova,Black Widow (616),COMICS_616,Avengers,street,170,60.0,true,Marvel Database / Earth-616,ready
+comics_steve_rogers_616,Steve Rogers,Captain America (616),COMICS_616,Avengers,superhuman,188,109.0,true,Marvel Database / Earth-616,ready
+comics_t_challa_616,T'Challa,Black Panther (616),COMICS_616,Wakanda,superhuman,183,91.0,true,Marvel Database / Earth-616,ready

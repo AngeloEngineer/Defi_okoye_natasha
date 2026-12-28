@@ -1,0 +1,31 @@
+{
+  "splitter": "LeaveOneGroupOut",
+  "n_splits": 16,
+  "n_rows_binary": 36,
+  "median_c": 0.05,
+  "dummy_log_loss": 0.6931,
+  "dummy_brier": 0.25,
+  "oof_log_loss": 0.7305,
+  "oof_brier": 0.2659,
+  "oof_weighted_accuracy": 0.5641,
+  "antisymmetry_max_err": 2.220446049250313e-16,
+  "coefficients_standardized": {
+    "diff_combat_skill": 0.15,
+    "diff_strength": 0.0465,
+    "diff_speed_mobility": 0.23,
+    "stealth_x_allow": 0.0251,
+    "combat_x_prep": 0.1454
+  },
+  "okoye_vs_natasha_mcu": [
+    {
+      "context_id": "ctx_urban_stealth_24h",
+      "p_okoye": 0.458,
+      "p_natasha": 0.542
+    },
+    {
+      "context_id": "ctx_dojo_no_prep",
+      "p_okoye": 0.4865,
+      "p_natasha": 0.5135
+    }
+  ]
+}

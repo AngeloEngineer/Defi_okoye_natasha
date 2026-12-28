@@ -1,0 +1,31 @@
+stat_id,character_id,state_label,source_type,source_ref,combat_skill_norm,strength_norm,speed_mobility_norm,durability_norm,stealth_norm,tech_gadget_norm,feat_summary,confidence
+st_okoye_mcu_v1,mcu_okoye,vibranium_spear,mcu_canon,MCU Black Panther (2018) / Infinity War (2018),0.940,0.620,0.740,0.660,0.550,0.800,Générale Dora Milaje maîtrise lance vibranium et corps-à-corps,0.920
+st_natasha_mcu_v1,mcu_natasha_romanoff,stealth_kit,mcu_canon,MCU Avengers / Winter Soldier / Black Widow,0.950,0.550,0.760,0.580,0.970,0.820,Espionnage infiltration gadgets électrochocs et grappling,0.900
+st_steve_mcu_v1,mcu_steve_rogers,standard,mcu_canon,MCU Captain America Civil War (2016),0.920,0.850,0.820,0.840,0.780,0.650,Sérum super-soldat bouclier vibranium endurance élevée,0.950
+st_bucky_mcu_v1,mcu_bucky_barnes,standard,mcu_canon,MCU Captain America Winter Soldier (2014),0.960,0.860,0.800,0.820,0.590,0.720,Bras bionique entraînement Hydra combat rapproché,0.950
+st_tchalla_mcu_v1,mcu_t_challa,standard,mcu_canon,MCU Black Panther (2018) / Civil War (2016),0.910,0.840,0.860,0.850,0.730,0.880,Habit vibranium cinétique et maîtrise martiale,0.920
+st_sam_mcu_v1,mcu_sam_wilson,standard,mcu_canon,MCU Falcon and the Winter Soldier / Brave New World,0.820,0.600,0.850,0.650,0.740,0.870,Exo-ailes tactique drones et bouclier,0.840
+st_clint_mcu_v1,mcu_clint_barton,standard,mcu_canon,MCU Avengers / Endgame / Hawkeye,0.900,0.560,0.700,0.570,0.860,0.850,Précision longue portée armes tactiques et CQC,0.860
+st_yelena_mcu_v1,mcu_yelena_belova,stealth_kit,mcu_canon,MCU Black Widow (2021) / Thunderbolts,0.910,0.550,0.750,0.570,0.930,0.810,Formation Chambre Rouge infiltration et gadgets,0.860
+st_shuri_mcu_v1,mcu_shuri,standard,mcu_canon,MCU Black Panther Wakanda Forever (2022),0.840,0.810,0.840,0.820,0.680,0.950,Synthèse herbacée armure vibranium et ingénierie,0.850
+st_nakia_mcu_v1,mcu_nakia,stealth_kit,mcu_canon,MCU Black Panther (2018) / Wakanda Forever,0.870,0.560,0.740,0.590,0.920,0.740,Agent infiltré anneaux-lames et mobilité,0.830
+st_ayo_mcu_v1,mcu_ayo,vibranium_spear,mcu_canon,MCU Civil War / Falcon and the Winter Soldier,0.890,0.600,0.720,0.640,0.620,0.780,Dora Milaje coordination tactique et lance,0.820
+st_killmonger_mcu_v1,mcu_erik_killmonger,standard,mcu_canon,MCU Black Panther (2018),0.930,0.850,0.830,0.840,0.790,0.860,Opérations spéciales costume vibranium agressif,0.900
+st_mbaku_mcu_v1,mcu_m_baku,standard,mcu_canon,MCU Black Panther / Infinity War / Endgame,0.860,0.820,0.680,0.850,0.450,0.550,Force brute Jabari allonge et résistance,0.860
+st_walker_mcu_v1,mcu_john_walker,standard,mcu_canon,MCU Falcon and the Winter Soldier,0.870,0.830,0.790,0.800,0.600,0.680,Sérum instable tactique militaire et bouclier,0.840
+st_alexei_mcu_v1,mcu_alexey_shostakov,standard,mcu_canon,MCU Black Widow (2021),0.840,0.840,0.700,0.830,0.420,0.520,Super-soldat vétéran puissance brute,0.800
+st_taskmaster_mcu_v1,mcu_antonia_dreykov,standard,mcu_canon,MCU Black Widow (2021),0.920,0.580,0.780,0.620,0.800,0.840,Mimétisme biométrique des styles de combat,0.840
+st_melina_mcu_v1,mcu_melina_vostokoff,stealth_kit,mcu_canon,MCU Black Widow (2021),0.860,0.540,0.690,0.560,0.910,0.860,Scientifique Chambre Rouge brouillage et pièges,0.780
+st_shangchi_mcu_v1,mcu_shang_chi,standard,mcu_canon,MCU Shang-Chi (2021),0.950,0.640,0.840,0.680,0.720,0.500,Maîtrise absolue arts martiaux sans anneaux,0.880
+st_kate_mcu_v1,mcu_kate_bishop,standard,mcu_canon,MCU Hawkeye (2021),0.760,0.480,0.680,0.500,0.720,0.740,Archerie agile et combat rapproché en progrès,0.780
+st_matt_mcu_v1,mcu_matt_murdock,standard,mcu_canon,MCU Daredevil,0.930,0.570,0.790,0.660,0.880,0.650,Sens radar esquive réflexe et bâtons,0.860
+st_frank_mcu_v1,mcu_frank_castle,standard,mcu_canon,MCU The Punisher,0.850,0.620,0.660,0.740,0.790,0.780,Endurance extrême armement et combat de rue,0.830
+st_crossbones_mcu_v1,mcu_crossbones,standard,mcu_canon,MCU Civil War (2016),0.820,0.660,0.670,0.680,0.580,0.790,Gantelets cinétiques et lutte lourde,0.790
+st_batroc_mcu_v1,mcu_batroc,standard,mcu_canon,MCU Winter Soldier (2014) / Falcon,0.830,0.590,0.750,0.600,0.660,0.480,Savate acrobatique et duel pur,0.770
+st_tony_mcu_v1,mcu_tony_stark,standard,mcu_canon,MCU Endgame / Civil War,0.780,0.920,0.930,0.920,0.600,0.990,Nanotechnologie IA tactique et puissance de feu,0.920
+st_peter_mcu_v1,mcu_peter_parker,standard,mcu_canon,MCU No Way Home (2021),0.820,0.930,0.950,0.880,0.820,0.780,Sens d'araignée agilité et force surhumaine,0.930
+st_gamora_mcu_v1,mcu_gamora,standard,mcu_canon,MCU Infinity War / Guardians,0.940,0.860,0.850,0.840,0.850,0.760,Assassin cybernétique maîtrise lame et CQC,0.890
+st_okoye_616_v1,comics_okoye_616,standard,comics_616,Marvel Earth-616 Black Panther runs,0.930,0.630,0.740,0.670,0.580,0.790,Référence Earth-616 Dora Milaje,0.720
+st_natasha_616_v1,comics_natasha_616,standard,comics_616,Marvel Earth-616 Black Widow runs,0.960,0.580,0.780,0.620,0.980,0.850,Référence Earth-616 espionnage et CQC,0.740
+st_steve_616_v1,comics_steve_rogers_616,standard,comics_616,Marvel Earth-616 Captain America runs,0.960,0.880,0.850,0.870,0.820,0.740,Référence Earth-616 pic humain et bouclier,0.760
+st_tchalla_616_v1,comics_t_challa_616,standard,comics_616,Marvel Earth-616 Black Panther runs,0.950,0.870,0.880,0.880,0.840,0.940,Référence Earth-616 roi du Wakanda et tech,0.760

@@ -1,0 +1,23 @@
+matchup_id,fighter_a_id,fighter_b_id,fighter_a_stat_id,fighter_b_stat_id,context_id,universe_code,source_type,source_ref,outcome_a,is_plot_armored,confidence,sample_weight,notes
+m_mcu_01,mcu_bucky_barnes,mcu_steve_rogers,st_bucky_mcu_v1,st_steve_mcu_v1,ctx_dojo_no_prep,MCU_199999,mcu_canon,Civil War confrontation initiale,1.00,false,0.920,0.920,Avantage momentané sans retenue initiale
+m_mcu_02,mcu_okoye,mcu_t_challa,st_okoye_mcu_v1,st_tchalla_mcu_v1,ctx_open_field,MCU_199999,mcu_canon,Black Panther affrontement rituel/garde,1.00,false,0.880,0.880,Duel cadré dans le seed initial
+m_mcu_03,mcu_natasha_romanoff,mcu_okoye,st_natasha_mcu_v1,st_okoye_mcu_v1,ctx_urban_stealth_24h,MCU_199999,community_poll,Estimation comparative embuscade,0.50,true,0.550,0.220,Écart compensé par furtivité et préparation
+m_mcu_04,mcu_okoye,mcu_natasha_romanoff,st_okoye_mcu_v1,st_natasha_mcu_v1,ctx_dojo_no_prep,MCU_199999,mcu_canon,Comparaison directe sans préparation,0.50,true,0.800,0.400,Équilibre relatif dans le seed initial
+m_mcu_05,mcu_steve_rogers,mcu_bucky_barnes,st_steve_mcu_v1,st_bucky_mcu_v1,ctx_open_field,MCU_199999,mcu_canon,Civil War combat final autoroute,1.00,false,0.940,0.940,Victoire finale de Steve sur Bucky
+m_mcu_06,mcu_t_challa,mcu_erik_killmonger,st_tchalla_mcu_v1,st_killmonger_mcu_v1,ctx_open_field,MCU_199999,mcu_canon,Black Panther duel final chutes du Warrior,1.00,false,0.950,0.950,Revanche canonique de T'Challa
+m_mcu_07,mcu_erik_killmonger,mcu_t_challa,st_killmonger_mcu_v1,st_tchalla_mcu_v1,ctx_dojo_no_prep,MCU_199999,mcu_canon,Black Panther premier défi chutes,1.00,false,0.930,0.930,Victoire initiale de Killmonger
+m_mcu_08,mcu_steve_rogers,mcu_crossbones,st_steve_mcu_v1,st_crossbones_mcu_v1,ctx_urban_stealth_24h,MCU_199999,mcu_canon,Civil War ouverture Lagos,1.00,false,0.920,0.920,Neutralisation rapide de Crossbones
+m_mcu_09,mcu_steve_rogers,mcu_batroc,st_steve_mcu_v1,st_batroc_mcu_v1,ctx_open_field,MCU_199999,mcu_canon,Winter Soldier Lemurian Star,1.00,false,0.940,0.940,Domination nette de Steve
+m_mcu_10,mcu_natasha_romanoff,mcu_yelena_belova,st_natasha_mcu_v1,st_yelena_mcu_v1,ctx_dojo_no_prep,MCU_199999,mcu_canon,Black Widow duel maison sécurisée,0.50,true,0.850,0.425,Échange serré sans issue définitive
+m_mcu_11,mcu_yelena_belova,mcu_clint_barton,st_yelena_mcu_v1,st_clint_mcu_v1,ctx_urban_stealth_24h,MCU_199999,mcu_canon,Hawkeye affrontement toit/appartement,0.00,false,0.860,0.860,Clint garde l'avantage décisif
+m_mcu_12,mcu_shang_chi,mcu_antonia_dreykov,st_shangchi_mcu_v1,st_taskmaster_mcu_v1,ctx_dojo_no_prep,MCU_199999,mcu_canon,Estimation CQC pur sans anneaux,1.00,false,0.780,0.780,Supériorité martiale de Shang-Chi
+m_mcu_13,mcu_okoye,mcu_ayo,st_okoye_mcu_v1,st_ayo_mcu_v1,ctx_dojo_no_prep,MCU_199999,mcu_canon,Falcon and Winter Soldier Sokovie,1.00,false,0.840,0.840,Hiérarchie Dora Milaje confirmée
+m_mcu_14,mcu_okoye,mcu_nakia,st_okoye_mcu_v1,st_nakia_mcu_v1,ctx_urban_stealth_24h,MCU_199999,mcu_canon,Estimation infiltration/interception,1.00,false,0.750,0.750,Avantage défensif Okoye
+m_mcu_15,mcu_john_walker,mcu_sam_wilson,st_walker_mcu_v1,st_sam_mcu_v1,ctx_open_field,MCU_199999,mcu_canon,Falcon and Winter Soldier finale,0.00,false,0.880,0.880,Travail d'équipe et mobilité Sam + Bucky
+m_mcu_16,mcu_john_walker,mcu_alexey_shostakov,st_walker_mcu_v1,st_alexei_mcu_v1,ctx_open_field,MCU_199999,mcu_canon,Thunderbolts confrontation super-soldats,1.00,false,0.790,0.790,Vitesse et réactivité Walker supérieures
+m_mcu_17,mcu_matt_murdock,mcu_frank_castle,st_matt_mcu_v1,st_frank_mcu_v1,ctx_urban_stealth_24h,MCU_199999,mcu_canon,Daredevil toit échange tactique,1.00,false,0.830,0.830,Mobilité et esquive Matt en CQC
+m_mcu_18,mcu_tony_stark,mcu_steve_rogers,st_tony_mcu_v1,st_steve_mcu_v1,ctx_dojo_no_prep,MCU_199999,mcu_canon,Civil War bunker duel final,0.00,true,0.870,0.435,Armure supérieure mais issue contrainte
+m_mcu_19,mcu_peter_parker,mcu_bucky_barnes,st_peter_mcu_v1,st_bucky_mcu_v1,ctx_open_field,MCU_199999,mcu_canon,Civil War aéroport interception,1.00,false,0.900,0.900,Force et réflexes Spider-Man
+m_mcu_20,mcu_gamora,mcu_natasha_romanoff,st_gamora_mcu_v1,st_natasha_mcu_v1,ctx_open_field,MCU_199999,mcu_canon,Estimation duel sans préparation,1.00,false,0.840,0.840,Avantage physique et létal Gamora
+m_616_01,comics_steve_rogers_616,comics_t_challa_616,st_steve_616_v1,st_tchalla_616_v1,ctx_dojo_no_prep,COMICS_616,comics_616,Estimation Earth-616 duel pur,0.50,false,0.720,0.720,Équilibre historique Earth-616
+m_616_02,comics_natasha_616,comics_okoye_616,st_natasha_616_v1,st_okoye_616_v1,ctx_urban_stealth_24h,COMICS_616,comics_616,Estimation Earth-616 infiltration,1.00,false,0.700,0.700,Avantage furtivité Earth-616
